@@ -6,9 +6,6 @@ It contains assignments from my Data Science training at TOPS Technologies, alon
 
 The goal is to maintain an organized record of my learning journey while strengthening my understanding through hands-on coding.
 
-## Topics Covered
-
-
 ## Purpose
 
 To build a strong practical foundation in Data Science by continuously learning, implementing concepts, and documenting my progress through code.
