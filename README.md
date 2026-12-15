@@ -1,13 +1,19 @@
-# Data-Science-Workbench
+# Data Science Workbench
 
-### A Collection of Practical Learning, Assignments & Experiments in Data Science.
+This repository serves as a central workspace for my Data Science learning and practical development.
 
-Welcome to my Data Science Workbench!
+It contains assignments from my Data Science training at TOPS Technologies, along with additional coding exercises, experiments, and implementations based on the concepts I learn and practice.
 
-This repository serves as a structured workspace for documenting my Data Science learning journey through hands-on assignments, practical exercises, and coding implementations.
+The goal is to maintain an organized record of my learning journey while strengthening my understanding through hands-on coding.
 
-It contains work completed during my Data Science training at TOPS Technologies, organized by topics for easy navigation and future reference.
+## Topics Covered
 
-My focus is on strengthening technical foundations, developing practical problem-solving skills, and continuously improving through hands-on learning.
 
-**Learn • Practice • Explore • Improve**
+## Purpose
+
+To build a strong practical foundation in Data Science by continuously learning, implementing concepts, and documenting my progress through code.
+
+---
+
+**Status:** Continuously Updated
+
