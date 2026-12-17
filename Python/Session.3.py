@@ -6,4 +6,31 @@
 3.
 <p>Finish 'bike_types.ipynb' by printing a quotation of the four money items with name and amount on each line, built only with str(), float(), int() and round(), ending with 'Total: 54850.0'. Add a last cell that prints type() of every variable used in the quotation. Run Restart & Run All and submit the notebook.</p> """
 
+# (1)
+price_text = "48500"
+accessories_text = "1250.50"
+insurance_text = "3299.50"
+rto_text = "1800"
+km_text = "32000"
+owner_count_text = "2"
+
+price = float(price_text)
+accessories = float(accessories_text)
+insurance = float(insurance_text)
+rto = float(rto_text)
+km = int(km_text)
+owner_count = int(owner_count_text)
+
+print(type(price))
+print(type(accessories))
+print(type(insurance))
+print(type(rto))
+print(type(km))
+print(type(owner_count))
+
+Total = price + accessories + insurance + rto
+print("on-road Total:",round(Total,2))
+
+
+#(2)
 
