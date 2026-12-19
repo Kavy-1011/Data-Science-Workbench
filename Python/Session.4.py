@@ -7,7 +7,6 @@
 <p>Create 'kirana_names.ipynb' with six messy product names in variables: ' sagar-TOOR dal 1kg ', 'MEHTA-oil 1L', ' patel-ATTA 5kg', 'jay-SUGAR 1kg ', ' om-POHA 500g' and 'laxmi-RICE 5kg'. Print a clean shelf label for each using strip(), replace('-', ' '), split() with ' '.join() to collapse double spaces, and capitalize(). 'MEHTA-oil 1L' must become 'Mehta oil 1l'. Constraint: Do not use loops; clean each name on its own line.</p>"""
 
 #(1)
-#(1)
 sku1 = "KIR-2026-0042-AMD"
 sku2 = "KIR-2025-0107-SRT"
 sku3 = "KIR-2026-0003-BRD"
@@ -38,3 +37,11 @@ print("Branch:", sku4[-3:])
 print("Reverse:", sku4[::-1])
 
 #(2)
+
+
+
+
+
+
+
+
